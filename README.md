@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Mohamed 👋
 
-<!--
-**mohamed112004mahmoud-ship-it/mohamed112004mahmoud-ship-it** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Junior Data Analyst** from Egypt. I turn data into clear, actionable insights using Python, Excel, and Power BI.
 
-Here are some ideas to get you started:
+I'm a Computer Science graduate (Faculty of Science, Zagazig University, 2026), focused on data analysis and building projects that answer real business questions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills
+
+- **Analysis:** Python, Pandas, NumPy, Statistics
+- **BI and Visualization:** Excel, Power BI, Matplotlib, Seaborn, Tableau
+- **DATABSE:** SQL
+
+## 📬 Contact
+
+- Email: mohamed112004mahmoud@gmail.com
